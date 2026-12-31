@@ -36,3 +36,13 @@ Set `LLM_API_KEY`, `LLM_API_URL`, and optionally `LLM_MODEL` as environment vari
 
 ## Important
 This is a starter support assistant. Replace sample FAQ content with approved internship documents and verify policies with the organization. Do not use it to make official academic, HR, or deadline decisions without human confirmation.
+
+## Internship Tasks
+- T1_app.py: LLM app with structured prompting (starter)
+- T2_rag_assistant.py: RAG assistant (starter)
+- T3_extract_summarize.py: PDF text extraction (starter)
+- T4_safe_agent.py: Tool-using agent (starter)
+- T5_evaluate.py: Response evaluation sheet
+- T6_integrated_app.py: UI/API integration (starter)
+
+Final project files: app.py, requirements.txt
